@@ -65,6 +65,8 @@ npm start
 
 https://documenter.getpostman.com/view/38451635/2sBXigLstN
 
+---
+
 ## Scalability Notes
 
 The current structure is modular — auth and tasks are separate modules with 
